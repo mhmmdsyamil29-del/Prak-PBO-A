@@ -2,8 +2,8 @@
 
 | Informasi Praktikan | Keterangan |
 | :--- | :--- |
-| **Nama** | Muhammad Rafif Akbar |
-| **NPM** | 4525210125 |
+| **Nama** | Muhammad Syamil |
+| **NPM** | 4525210130 |
 | **Kelas** | A |
 | **Mata Kuliah** | Pemrograman Berbasis Objek (PBO) |
 | **Pertemuan** | 10 - Exception Handling dan Pemrograman Defensif |
